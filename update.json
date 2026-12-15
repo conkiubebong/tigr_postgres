@@ -1,20 +1,25 @@
 {
   "name": "tigr_postgres",
   "description": "Encode PostgreSQL extended queries and identify complete protocol frames in pure Tigr.",
-  "imports": [
-    "postgres"
-  ],
-  "verified_targets": [
-    "windows-x64",
-    "linux-x64"
-  ],
-  "latest": "v0.1.1",
+  "latest": "v0.2.0",
   "versions": {
     "v0.1.1": {
       "url": "https://github.com/conkiubebong/tigr-postgres/releases/download/v0.1.1/tigr-postgres-v0.1.1.zip",
       "sha256": "cf6db8e80871df1f06c59c63cefb6643f5fd718d1e13778826224b01116d4e67",
       "date": "2026-12-11",
       "dependencies": {}
+    },
+    "v0.2.0": {
+      "url": "https://github.com/conkiubebong/tigr_postgres/releases/download/v0.2.0/tigr_postgres-v0.2.0.zip",
+      "sha256": "60b542eb806510dde9db35a03351842fb651aec7e20a8dac6c7d24096c63185c",
+      "date": "2026-12-15",
+      "dependencies": {}
     }
-  }
+  },
+  "imports": [
+    "postgres"
+  ],
+  "verified_targets": [
+    "windows-x64"
+  ]
 }
