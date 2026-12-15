@@ -1,4 +1,4 @@
-# tigr-postgres documentation
+# tigr_postgres documentation
 
 - [Sending a query](queries.md): parameters, NULL, byte limits and what the batch contains.
 - [Reading replies](frames.md): splitting a receive buffer into frames.

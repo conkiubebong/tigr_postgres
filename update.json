@@ -1,5 +1,5 @@
 {
-  "name": "tigr-postgres",
+  "name": "tigr_postgres",
   "description": "Encode PostgreSQL extended queries and identify complete protocol frames in pure Tigr.",
   "imports": [
     "postgres"

@@ -1,11 +1,11 @@
-# tigr-postgres
+# tigr_postgres
 
-Encode PostgreSQL extended queries and find complete protocol frames in pure Tigr. It implements part of the PostgreSQL v3 wire protocol and does no I/O: bring your own TCP connection (for example [tigr-net](https://github.com/conkiubebong/tigr-net)) and handle startup, authentication, TLS and row decoding yourself. Verified targets: Windows x64 and Linux x64.
+Encode PostgreSQL extended queries and find complete protocol frames in pure Tigr. It implements part of the PostgreSQL v3 wire protocol and does no I/O: bring your own TCP connection (for example [tigr_net](https://github.com/conkiubebong/tigr_net)) and handle startup, authentication, TLS and row decoding yourself. Verified targets: Windows x64 and Linux x64.
 
 ## Install
 
 ```
-daomai install tigr-postgres
+daomai install tigr_postgres
 ```
 
 ## Quick start

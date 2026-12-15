@@ -1,12 +1,12 @@
 # Module map
 
-Public API and dependency map for **tigr-postgres**, checked against `__init__.tg`.
+Public API and dependency map for **tigr_postgres**, checked against `__init__.tg`.
 
 - Distribution/import identifiers: `postgres`
 
 ## Capabilities
 
-Install with `daomai install tigr-postgres`. Imports: `postgres`. No external Tigr packages. Verified targets: Windows x64 and Linux x64. See the [documentation](docs/README.md).
+Install with `daomai install tigr_postgres`. Imports: `postgres`. No external Tigr packages. Verified targets: Windows x64 and Linux x64. See the [documentation](docs/README.md).
 
 | Task | Public API | Source owner |
 | --- | --- | --- |
