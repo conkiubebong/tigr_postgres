@@ -1,6 +1,10 @@
 {
   "name": "tigr_postgres",
   "description": "Encode PostgreSQL extended queries and identify complete protocol frames in pure Tigr.",
+  "summary": "Encode PostgreSQL v3 extended queries and find complete protocol frames in pure Tigr; does no I/O and you bring your own TCP connection.",
+  "domain": "database",
+  "use_when": "Use it to speak the PostgreSQL wire protocol over your own socket; it is not a full client and has no connection handling.",
+  "keywords": ["postgres", "postgresql", "wire protocol", "extended query", "sql", "frame", "libpq"],
   "latest": "v0.2.0",
   "versions": {
     "v0.1.1": {
